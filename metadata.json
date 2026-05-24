@@ -1,0 +1,6 @@
+{
+  "name": "NIET Analytics",
+  "description": "Academic Performance Intelligence Platform for Noida Institute of Engineering and Technology (NIET). Parses spreadsheet files, maps columns with Gemini, and visualizes grade distributions and backlog trends with PDF export capability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
